@@ -25,25 +25,15 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+1. Identify the given model and open a new assembly project in Fusion 360.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Import all the required components (Finger, Gear Linkage, Secondary Linkage, and Base) using the Insert Derive option.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+3. Place the Base component on the XY plane and align the Gear Linkage with its respective slot using Modify > Align. Use the Flip option if needed.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+4. Repeat the same alignment process for the remaining components. Use the Move option if any component does not fit properly into its slot.
+   
+<img width="1532" height="815" alt="Screenshot 2026-12-06 174132" src="https://github.com/user-attachments/assets/c40c4c86-60e3-4b78-9837-39b068ac91fc" />
 
 ## INPUT: 
 
@@ -63,6 +53,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+<img width="1006" height="705" alt="Screenshot 2026-12-06 174240" src="https://github.com/user-attachments/assets/4940e1f3-7a7f-497c-ad84-4107ee84d7f7" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
